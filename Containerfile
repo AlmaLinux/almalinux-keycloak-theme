@@ -1,4 +1,4 @@
-FROM quay.io/keycloak/keycloak:26.2
+FROM quay.io/keycloak/keycloak:26.8.3
 
 # Set environment variables for the initial admin user.
 # IMPORTANT: Use these credentials for development only.
